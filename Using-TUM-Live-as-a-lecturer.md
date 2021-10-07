@@ -2,7 +2,7 @@ Congratulations, you got your brand-new TUM-Live account. What's next?
 
 # Setup your account. 
 
-If you want to use this service but didn't get an email regarding your TUM-Live account yet, please request it at  rbg-multimedia  @ in.tum.de. Use the link in the email to set a password. You can now login with your email address and your password.
+If you want to use this service but didn't get an email regarding your TUM-Live account yet, please request it at  live  @ rbg.tum.de. Use the link in the email to set a password. You can now login with your email address and your password.
 
 # Create a course
 
