@@ -47,7 +47,7 @@ You are ready to start the stream! It's recommended to start streaming a few min
 
 # Pausing your Stream
 
-If you want to pause your stream, feel free to do so by just hitting `Stop Streaming` in OBS. Pauses can be up to two hours long. After this timespan, the video will be processed and uploaded as VoD. If you use a seperate scene for pausing your students don't need to reload the page when you start the stream again though.
+Please use a pause-screen in OBS instead of stopping and restarting the stream. 
 
 # After the Stream
 
