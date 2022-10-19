@@ -24,7 +24,9 @@ There's a few things to consider:
 If you provided a course ID, the lectures are added automatically. You can always add more lectures at the bottom of the page. 
 If you want, help your students out, add a short name to your lectures. E.g. `Lecture 1: ISO/OSI model`
 
-# Set up OBS
+# Set up streaming Software
+
+## Set up OBS
 
 Upon opening OBS the first time, you are greeted with a setup page:
 
@@ -32,6 +34,16 @@ Upon opening OBS the first time, you are greeted with a setup page:
 - Base Resulution should be 1920x1080 or at least 16:9 aspect ratio, FPS is not relevant. If you don't want to livestream a let's play, students might benefit from faster loading times if you choose 30 fps.
 - Service: Custom. Uncheck `Estimate bitrate with bandwidth test` and fill out `Server` and streaming key with dummy value for now. (E.g. `rtmp://live.mm.rbg.tum.de` and `abc`). 2000 Kbps should be fine, you can get away with less if your connection can't handle the default.
 - Apply settings
+
+## Set up Zoom
+
+Bei (TUM)-Zoom muss in den Einstellungen das Häckchen für "Benutzerdefinierter Live Streaming Service"
+aktiviert sein, damit dann "IN" der Zoom-Session das Streaming aktiviert werden kann. Dies erfolgt bei
+den drei Punkten (...) unten rechts im Zoom Menü.
+
+![grafik](https://user-images.githubusercontent.com/13572129/196688193-f3009b6e-8db4-4534-bd38-85f37132aeee.png)
+![grafik](https://user-images.githubusercontent.com/13572129/196688277-17c48d87-6beb-41d3-a264-7a32f2442331.png)
+
 
 # Get your stream Key
 
