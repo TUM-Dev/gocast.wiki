@@ -31,6 +31,6 @@ Head back to OBS and enter these secrets under Settings -> Stream:
 
 ![image](https://user-images.githubusercontent.com/44805696/231696903-22fedbb3-24c7-4839-b249-22f8746b08bd.png)
 
-You can now start your stream. To be on the save side, we also recommend recording the lecture locally: 
+You can now start your stream. To be on the safe side, we also recommend recording the lecture locally: 
 
 ![image](https://user-images.githubusercontent.com/44805696/231697706-f4099350-bb4a-43bf-9dd2-12c605268bf5.png)
