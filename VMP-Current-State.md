@@ -3,6 +3,8 @@
 * Lokale aufzeichung und HDDs einbauen
 * Remote management
 * Dual Hörsaal in single VMP (Interims II)
+* Kontaktpersonen und Zugriffe (physisch) dokumentieren
+* Provisionierung dokumentieren
 
 # Rooms 
 
