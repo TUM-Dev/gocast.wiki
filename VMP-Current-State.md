@@ -11,12 +11,11 @@
 ## Galileo Audimax 
 
 Produktiv, alles ok.
+* Sound zu leise => Email an Techniker, um Dante zu rekonfigurieren
 
 ## Galileo Hörsaal
 
-Hardware installiert, funktion ok.
-
-* Sound zu leise => Email an Techniker, um Dante zu rekonfigurieren
+Hardware installiert, funktion ok, bisher nicht produktiv getestet.
 
 ## Interims II 
 
