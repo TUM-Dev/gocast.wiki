@@ -19,3 +19,7 @@ Hardware installiert, funktion ok.
 ## Interims II 
 
 Hardware bisher nicht vorhanden, muss noch eingebaut werden. Besichtigung mit ZA4 zuerst.
+
+## MW 1801
+
+In Planning, nach Interims II
