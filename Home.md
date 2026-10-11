@@ -1,1 +1,1 @@
-Welcome to the TUM-Live wiki!
+The documentation has moved to <https://docs.tum.live/docs/intro>.

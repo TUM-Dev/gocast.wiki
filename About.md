@@ -1,1 +1,0 @@
-Welcome to the GitHub Repository of the RBGs new Live-streaming and VOD service. 
